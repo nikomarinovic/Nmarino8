@@ -11,25 +11,25 @@ I’m always eager to learn new technologies, take on challenging projects, and 
 ## 💻 Tech & Tools
 
 ### Programming Languages
-<img src="https://skillicons.dev/icons?i=c,cs,js,html,css,python,swift" />
+![My Skills](https://icon-vault.netlify.app/image?icons=c,cs,javascript,html,css,pythondark,swift&size=52&gap=16&align=left)
 
 ### Development & Command Line
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,powershell,bash,npm" />
+![My Skills](https://icon-vault.netlify.app/image?icons=vscodedark,visualstudiodark,applexcode,powershelldark,bashdark,npmdark&size=52&gap=16&align=left)
 
 ### Version Control
-<img src="https://skillicons.dev/icons?i=git,github" />
+![My Skills](https://icon-vault.netlify.app/image?icons=git,githubdark,gitlabdark&size=52&gap=16&align=left)
 
 ### Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express,nextjs,vite" />
+![My Skills](https://icon-vault.netlify.app/image?icons=dotnet,nodejsdark,expressjsdark,nextjsdark,vitedark,tailwinddark&size=52&gap=16&align=left)
 
 ### Databases
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,supabase,firebase" />
+![My Skills](https://icon-vault.netlify.app/image?icons=mysqldark,sqlite,microsoftmssqldark,supabasedark,googlefirebasedark&size=52&gap=16&align=left)
 
 ### Platforms & Cloud
-<img src="https://skillicons.dev/icons?i=netlify,gcp,aws" />
+![My Skills](https://icon-vault.netlify.app/image?icons=netlifydark,verceldark,googlegcpdark,amazonawsdark&size=52&gap=16&align=left)
 
 ### Operating Systems
-<img src="https://skillicons.dev/icons?i=linux,kali,mint,ubuntu,windows,apple" />
+![My Skills](https://icon-vault.netlify.app/image?icons=linuxdark,kalilinuxdark,linuxmintdark,ubuntulinuxdark,archlinuxdark,microsoftwindowsdark,apple&size=52&gap=16&align=left)
 
 ---
 
@@ -48,34 +48,6 @@ A curated collection of useful tools, developer resources, and websites worth bo
 **Focus:** Developer Tools · Resources · Open Source
 
 [View Repository →](https://github.com/nikomarinovic/awesome-links)
-
----
-
-### PortScanner
-
-<a href="https://github.com/nikomarinovic/port-scanner"><img src="https://raw.githubusercontent.com/nikomarinovic/port-scanner/main/public/portscanner-social-preview.png" width="500" alt="PortScanner"></a>
-
-An asynchronous TCP port scanner and service fingerprinter written in Python. Designed to explore network services, identify open ports, and help users better understand the services exposed by a target host.
-
-**Focus:** Networking · TCP/IP · Service Detection
-
-**Built with:** Python · Async I/O
-
-[View Repository →](https://github.com/nikomarinovic/port-scanner)
-
----
-
-### URL Parser
-
-<a href="https://github.com/nikomarinovic/url-parser"><img src="https://raw.githubusercontent.com/nikomarinovic/url-parser/main/public/urlparser-social-preview.png" width="500" alt="URL Parser"></a>
-
-A URL parsing and security analysis toolkit for developers, security researchers, and automation workflows. Provides a foundation for inspecting URL components and working with URL data in security-focused applications.
-
-**Focus:** URL Parsing · Security Analysis · Developer Tools
-
-**Built with:** Python
-
-[View Repository →](https://github.com/nikomarinovic/url-parser)
 
 ---
 
